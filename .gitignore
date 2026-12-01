@@ -1,0 +1,9 @@
+/data
+/results
+/logs
+/envs
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
