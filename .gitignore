@@ -1,9 +1,27 @@
+# Scientific data, runtime outputs, and installed environments
 /data
-/results
-/logs
+/env
 /envs
+/log
+/logs
+/result
+/results
+/metadata
+/private
+/backup
+/review_pending
+
+# Local caches, editor files, and credentials
 .DS_Store
-__pycache__/
 .ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Ruserdata
 .env
 .env.*
+!.env.example
+*.o[0-9]*
+*.e[0-9]*
+/tool
